@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+.env.*
+!.env.docker.example
+!.env.example
+*.tok
+
+# Build outputs & dependencies
+backend/target/
+frontend/node_modules/
+frontend/dist/
+*.class
+*.jar
+*.log
+
+# Uploads & runtime data
+backend/uploads/
+
+# OS & IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Scratch / test / debug artifacts
+rr.json
+up.json
+meta.json
+test.pdf
+test-accounts.xlsx
+backend/Q*.java
